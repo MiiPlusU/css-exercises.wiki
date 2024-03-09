@@ -24,4 +24,4 @@ In this case, flex is actually a shorthand for flex-grow, flex-shrink and flex-b
 
 if flex shorthand is defined with only one property, its being applied to flex-grow.
 
-so basically, flex: 1 is flex 1, 1, 0, meaning flex-grow:1
+so basically, flex: 1 is flex 1, 1, 0, meaning flex-grow: 1, flex-shrink: 1, flex-basis: 0.
