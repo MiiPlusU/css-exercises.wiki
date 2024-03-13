@@ -25,3 +25,19 @@ In this case, flex is actually a shorthand for flex-grow, flex-shrink and flex-b
 if flex shorthand is defined with only one property, its being applied to flex-grow.
 
 so basically, flex: 1 is flex 1, 1, 0, meaning flex-grow: 1, flex-shrink: 1, flex-basis: 0.
+
+### Flex Grow
+If all the flex items have flex: 1 and one has flex: 2, then the one that has flex 2 will be double the otehrs 
+
+### Flex Shrink
+Flex shrink only works if the flex container is smaller than the flex items
+The default shrink factor is flex-shrink: 1
+an item with flex-shrink: 0 will not shrink
+
+Flex elements will attempt to fill the space of their parent element, not always respecting width.
+
+### Flex Basis
+flex-basis sets the initial size of the flex item. 0% is the default and ignores width declarations, auto checks for width declaration. if the first valu of flex is a positive number, flex-basis defaults to 0, otherwise the default is actually auto.
+flex: 1 1 auto is equivalent to using flex: auto
+
+In practice you will likely not be using complex values for flex-grow, flex-shrink or flex-basis. Generally, you’re most likely to use declarations like flex: 1; to make divs grow evenly and flex-shrink: 0 to keep certain divs from shrinking.
