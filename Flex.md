@@ -73,3 +73,7 @@ flex: revert-layer; undoes changes to its flex, refers to its parent element in 
 flex: unset; combo of inherit and initial, sets the flex value to its inherited value if one exists, otherwise does a flex initial
 
 By default flex items don't shrink below their minimum content size. To change this, set the item's [min-width](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width) or [min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height)
+
+### MDN Trial and Error
+flex-basis: 1%; - The initial main size of the flex item is set to 1% of the flex container's main size
+flex-basis: 1; - The initial main size of the flex item is set to 1
