@@ -74,6 +74,12 @@ flex: unset; combo of inherit and initial, sets the flex value to its inherited 
 
 By default flex items don't shrink below their minimum content size. To change this, set the item's [min-width](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width) or [min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height)
 
-### MDN Trial and Error
 flex-basis: 1%; - The initial main size of the flex item is set to 1% of the flex container's main size
 flex-basis: 1; - The initial main size of the flex item is set to 1
+
+flex: 4% 1 auto;
+flex: 4 1 auto;
+flex: 4px 1 auto;
+all of these first values do the same thing, the flex item will grow four times as much as other flex items
+
+By default flex items don't shrink below their minimum content size. To change this, set the item's [min-width](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width) or [min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height).
