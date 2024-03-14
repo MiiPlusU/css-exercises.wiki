@@ -37,8 +37,9 @@ an item with flex-shrink: 0 will not shrink
 Flex elements will attempt to fill the space of their parent element, not always respecting width.
 
 ### Flex Basis
-flex-basis sets the initial size of the flex item. 0% is the default and ignores width declarations, auto checks for width declaration. if the first valu of flex is a positive number, flex-basis defaults to 0, otherwise the default is actually auto.
+flex-basis sets the initial size of the flex item. 0% is the default and ignores width declarations, auto checks for width declaration. **if the first value of flex is a positive number, flex-basis defaults to 0, otherwise the default is actually auto.**
 flex: 1 1 auto is equivalent to using flex: auto
+A preferred size of 0 must have a unit to avoid being interpreted as a flexibility
 
 In practice you will likely not be using complex values for flex-grow, flex-shrink or flex-basis. Generally, you’re most likely to use declarations like flex: 1; to make divs grow evenly and flex-shrink: 0 to keep certain divs from shrinking.
 
@@ -47,7 +48,7 @@ flex: initial is, flex: 0 1 auto, flex initial basically sets the item to its de
 
 flex: auto is the same as flex: 1 1 auto, which sizes the item based on width and height properties, makes them fully flexible, they absorb any free space along the main axis. if all items are either flex: auto, flex: initial: or flex: none, any positive space after the items have been sized will be distributed evenly
 
-flex: none is equivalen tto flex: 0 0 auto, which bases size off of width and height, this makes them inflexible because they are not allowed to shrink or grow
+flex: none is equivalent to flex: 0 0 auto, which bases size off of width and height, this makes them inflexible because they are not allowed to shrink or grow
 
 flex: <positive number> 1 0 makes the flex item flexible, sets the flex basis to 0, meaning it is initially not sized according to its content, the size is not set explicitly, it starts from 0
 
@@ -57,3 +58,18 @@ there are short and longhand properties of flexibility, you can use independent 
 **flex shorthand is recommended over flex-shrink, negative numbers are invalid**
 **flex shorthand is recommended over flex-basis**
 if flex-basis is set to auto, the browser will use the content to determine size, if flex basis is set to a value, it'll start at that value?
+
+### MDN Docs Flex Demo
+/* One value, width/height: flex-basis */
+flex: 10em; its like font size of the element
+flex: 30%; item will grow 30% in proportion to the container size
+flex: min-content; item will adjust to the minimum size of its content
+
+/* Global values */ These properties control inheritance, state, and reset flex properties
+flex: inherit; inherits its flex property from its parent
+flex: initial; flex 0, 1, auto, will remove any previous customizations and restore to initial state of flex property
+flex: revert; undoes changes to its flex, refers to its parent element for flex values, otherwise does a flex-initial
+flex: revert-layer; undoes changes to its flex, refers to its parent element in the current layer for flex values, changes only within the current layer, same rule applies otherwise as flex: revert
+flex: unset; combo of inherit and initial, sets the flex value to its inherited value if one exists, otherwise does a flex initial
+
+By default flex items don't shrink below their minimum content size. To change this, set the item's [min-width](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width) or [min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height)
