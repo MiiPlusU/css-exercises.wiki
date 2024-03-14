@@ -41,3 +41,19 @@ flex-basis sets the initial size of the flex item. 0% is the default and ignores
 flex: 1 1 auto is equivalent to using flex: auto
 
 In practice you will likely not be using complex values for flex-grow, flex-shrink or flex-basis. Generally, you’re most likely to use declarations like flex: 1; to make divs grow evenly and flex-shrink: 0 to keep certain divs from shrinking.
+
+### Basic Values of Flex
+flex: initial is, flex: 0 1 auto, flex initial basically sets the item to its default values
+
+flex: auto is the same as flex: 1 1 auto, which sizes the item based on width and height properties, makes them fully flexible, they absorb any free space along the main axis. if all items are either flex: auto, flex: initial: or flex: none, any positive space after the items have been sized will be distributed evenly
+
+flex: none is equivalen tto flex: 0 0 auto, which bases size off of width and height, this makes them inflexible because they are not allowed to shrink or grow
+
+flex: <positive number> 1 0 makes the flex item flexible, sets the flex basis to 0, meaning it is initially not sized according to its content, the size is not set explicitly, it starts from 0
+
+### Components of flexibility
+there are short and longhand properties of flexibility, you can use independent longhand to control specific properties
+**flex shorthand is recommended over flex-grow, negative numbers are invalid**
+**flex shorthand is recommended over flex-shrink, negative numbers are invalid**
+**flex shorthand is recommended over flex-basis**
+if flex-basis is set to auto, the browser will use the content to determine size, if flex basis is set to a value, it'll start at that value?
