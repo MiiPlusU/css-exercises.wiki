@@ -90,4 +90,6 @@ When using flex: column, flex-basis: refers to height for obvious reasons
 
 flex-direction: row is default behavior for block level elements, which are adjusted by width, flex-column they default to their height, so that's the complex one
 
+block-level elements default to the full width of their parent.
+
 __**There are situations where the behavior of flex-direction could change if you are using a language that is written top-to-bottom or right-to-left, but you should save worrying about that until you are ready to start making a website in Arabic or Hebrew.**__
