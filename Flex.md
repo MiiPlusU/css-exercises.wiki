@@ -81,3 +81,13 @@ flex: 4% 1 auto;
 flex: 4 1 auto;
 flex: 4px 1 auto;
 all of these first values do the same thing, the flex item will grow four times as much as other flex items
+
+
+### Axes
+flex-grow: 1 would not work the same on flex-direction: column because flex-basis defaults to 0 meaning no height to adjust to because empty divs by default have a height of 0, but flex-grow: 1 or flex 1 1 auto or putting a height on the flex container will fix that. 
+
+When using flex: column, flex-basis: refers to height for obvious reasons
+
+flex-direction: row is default behavior for block level elements, which are adjusted by width, flex-column they default to their height, so that's the complex one
+
+__**There are situations where the behavior of flex-direction could change if you are using a language that is written top-to-bottom or right-to-left, but you should save worrying about that until you are ready to start making a website in Arabic or Hebrew.**__
