@@ -93,3 +93,14 @@ flex-direction: row is default behavior for block level elements, which are adju
 block-level elements default to the full width of their parent.
 
 __**There are situations where the behavior of flex-direction could change if you are using a language that is written top-to-bottom or right-to-left, but you should save worrying about that until you are ready to start making a website in Arabic or Hebrew.**__
+
+### Alignment
+you have to remove flex: 1 from the item for these properties to work because that fills up available space
+obviously to align you'd have to apply the alignment to the container
+justify-content: space-between aligns items equally across the main axis
+justify-content: center aligns items in the center across the main axis
+align-items: center aligns items along the cross axis
+ie if flex-direction: column, the main axis is vertical so the cross axis is horizontal
+ie if flex-direction: row, the main axis is horizontal, so the cross axis is vertical
+gap is a new property that works like margin, adds space between items
+example use '''gap: 8px'''
