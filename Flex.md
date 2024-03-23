@@ -104,3 +104,54 @@ ie if flex-direction: column, the main axis is vertical so the cross axis is hor
 ie if flex-direction: row, the main axis is horizontal, so the cross axis is vertical
 gap is a new property that works like margin, adds space between items
 example use '''gap: 8px'''
+
+
+### Interactive Guide To Flexbox
+CSS is comprised of different layout algorithms called layout modes, and each layout mode has its own sub language.
+Default layout mode is flow layout, flexbox is another layout mode
+when display: flex, creates flex formatting context, parent container flex will result in child elements as flex
+Each layout algorithm has a specific use case, the default flow layout is used to create digital docs, it is essentially Microsoft word
+CSS Grid is another layout mode, and solves different problems meaning different use cases
+Flexbox is all about orienting things in rows and columns
+flex-direction being based on a primary and cross axis is unique to flexbox
+
+children will be positioned by default according to 2 rules
+Primary axis: Children will be bunched up at the start of the container.
+Cross axis: Children will stretch out to fill the entire container.
+
+justify-content:
+space-between
+space-around
+flex-start
+flex-end
+center
+space-evenly
+
+align-items:
+stretch
+flex-start
+center
+flex-end
+baseline
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/8ea1d10a-0626-478d-bd27-2e3abb507042)
+
+**align-self as opposed to justify-content and align-items is applied to the child element not the container, it has the same properties as align-items**
+
+**why is there an align-self, but not a justify-self??**
+justify — to position something along the primary axis.
+align — to position something along the cross axis.
+content — a group of “stuff” that can be distributed.
+items — single items that can be positioned individually.
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/396773bf-802b-476e-8888-3d98a0fd591e)
+
+There's no justify-items for the same reason that there's no justify-self; when it comes to the primary axis, we have to think of the items as a group, as content that can be distributed.
+**align-content does exist**
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/392c30ed-e7a4-4c03-9e5b-bd19db0aaf1c)
+In Flexbox, however, the width property is implemented differently. It's more of a suggestion than a hard constraint.
+The specification has a name for this: the hypothetical size. It's the size an element would be, in a perfect utopian world, with nothing getting in the way.
+Alas, things are rarely so simple. In this case, the limiting factor is that the parent doesn't have room for a 2000px-wide child. And so, the child's size is reduced so that it fits.
+
+CSS is essentially a collection of layout modes. Each layout mode is an algorithm that can implement or redefine each CSS property. We provide an algorithm with our CSS declarations (key/value pairs), and the algorithm decides how to use them.
