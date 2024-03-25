@@ -163,3 +163,35 @@ Not exactly the same
 In general, we can use width and flex-basis interchangeably in a Flex row, but there are some exceptions. For example, the width property affects replaced elements like images differently than flex-basis. Also, width can reduce an item below its minimum size, while flex-basis can't.
 
 It's well outside the scope of this blog post, but I wanted to mention it, because you may occasionally run into edge-cases where the two properties have different effects.
+
+By default, elements in a Flex context will shrink down to their minimum comfortable size along the primary axis. This often creates extra space.
+
+We can specify how that space should be consumed with the flex-grow property
+multiple children with flex-grow? extra space is divided between each child
+
+flex grow example: grows proportionally
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/844fca67-ca1d-4fba-8c35-ebc514de9498)
+
+flex shrink example: shrinks proportionally
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/dd44f7b3-f96a-4be7-912c-a4ac9872e446)
+
+**flex-basis and width serve the same purpose, flex-basis is convention tho**
+flex-shrink and flex-grow are multipliers, its all about the ratio of the children home boy
+As we saw earlier, though, the shrinking algorithm will also try and preserve the proportions between siblings
+there needs to be container space for flex-grow to work
+there needs to be no container space for flex-shrink to work
+
+**The Flexbox algorithm refuses to shrink a child below its minimum size. **
+**Text inputs have a default minimum size of 170px-200px**
+**For an element containing text, the minimum width is the length of the longest unbreakable string of characters.**
+****setting min-width and min-height can bypass flex restrictions on shrinking and growing****
+
+Flex Gap
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/87f87984-d348-4342-85e9-40a615c308c1)
+gap is a relatively new addition to the Flexbox language, but it's been [implemented across all modern browsers](https://caniuse.com/?search=gap) since early 2021.
+
+The margin property is used to add space around a specific element. In some layout modes, like Flow and Positioned, it can even be used to center an element, with margin: auto.
+
+Most of the time when we work in two dimensions, we'll want to use CSS Grid, but Flexbox + flex-wrap definitely has its uses!
+flex-wrap: wrap, we no longer have a single primary axis line that can skewer each item. Effectively, each row acts as its own mini flex container. Instead of 1 big skewer, each row gets its own skewer:
+With flex-wrap: wrap, each item goes from row to stacked like a column when theres no space, it wraps around each other
