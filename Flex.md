@@ -195,3 +195,38 @@ The margin property is used to add space around a specific element. In some layo
 Most of the time when we work in two dimensions, we'll want to use CSS Grid, but Flexbox + flex-wrap definitely has its uses!
 flex-wrap: wrap, we no longer have a single primary axis line that can skewer each item. Effectively, each row acts as its own mini flex container. Instead of 1 big skewer, each row gets its own skewer:
 With flex-wrap: wrap, each item goes from row to stacked like a column when theres no space, it wraps around each other
+
+### [Typical use cases of Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox)
+Navigation:
+[Space distributed outside the items](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#space_distributed_outside_the_items)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/c6a5a841-9b21-45b7-a3a0-0bc6a918d90a)
+
+[Space distributed within the items](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#space_distributed_within_the_items)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/94e0aa4b-49cc-42a6-91fd-9615ca8982c3)
+
+[Split navigation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#split_navigation)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/35a9db7b-13c9-48d1-8712-61fd46d7cb41)
+
+[Center item](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#center_item)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/6243a5ad-05ff-450b-964d-eb68e2655938)
+As in the example above, make a container into a flex container, and then use either align-items on the parent element or target the flex item itself with align-self.
+
+[Card layout pushing footer down](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#card_layout_pushing_footer_down)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/c8312124-3e58-4599-b32c-fbc2931224a8)
+
+[Media objects](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#media_objects)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/f5e30ed3-540e-41aa-a385-de7b20df9340)
+
+[Flipping the media object](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#flipping_the_media_object)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/9dba0ddf-70d4-4a0a-b6bb-3dc050da9a4e)
+
+Seems like flex 1 will make it block, flex auto will make it grow based on content and width provided I believe??
+[Form controls](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#form_controls)
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/4cdd0fed-3a5d-4447-808d-338f370d17e4)
+
+how he added an extra label
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/c1877dba-0c0f-497c-b016-a9dab27f2ee1)
+
+
+
+
