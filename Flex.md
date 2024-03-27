@@ -26,24 +26,24 @@ if flex shorthand is defined with only one property, its being applied to flex-g
 
 so basically, flex: 1 is flex 1, 1, 0, meaning flex-grow: 1, flex-shrink: 1, flex-basis: 0.
 
-### Flex Grow
+## Flex Grow
 If all the flex items have flex: 1 and one has flex: 2, then the one that has flex 2 will be double the otehrs 
 
-### Flex Shrink
+## Flex Shrink
 Flex shrink only works if the flex container is smaller than the flex items
 The default shrink factor is flex-shrink: 1
 an item with flex-shrink: 0 will not shrink
 
 Flex elements will attempt to fill the space of their parent element, not always respecting width.
 
-### Flex Basis
+## Flex Basis
 flex-basis sets the initial size of the flex item. 0% is the default and ignores width declarations, auto checks for width declaration. **if the first value of flex is a positive number, flex-basis defaults to 0, otherwise the default is actually auto.**
 flex: 1 1 auto is equivalent to using flex: auto
 A preferred size of 0 must have a unit to avoid being interpreted as a flexibility
 
 In practice you will likely not be using complex values for flex-grow, flex-shrink or flex-basis. Generally, you’re most likely to use declarations like flex: 1; to make divs grow evenly and flex-shrink: 0 to keep certain divs from shrinking.
 
-### Basic Values of Flex
+## Basic Values of Flex
 flex: initial is, flex: 0 1 auto, flex initial basically sets the item to its default values
 
 flex: auto is the same as flex: 1 1 auto, which sizes the item based on width and height properties, makes them fully flexible, they absorb any free space along the main axis. if all items are either flex: auto, flex: initial: or flex: none, any positive space after the items have been sized will be distributed evenly
@@ -52,14 +52,14 @@ flex: none is equivalent to flex: 0 0 auto, which bases size off of width and he
 
 flex: <positive number> 1 0 makes the flex item flexible, sets the flex basis to 0, meaning it is initially not sized according to its content, the size is not set explicitly, it starts from 0
 
-### Components of flexibility
+## Components of flexibility
 there are short and longhand properties of flexibility, you can use independent longhand to control specific properties
 **flex shorthand is recommended over flex-grow, negative numbers are invalid**
 **flex shorthand is recommended over flex-shrink, negative numbers are invalid**
 **flex shorthand is recommended over flex-basis**
 if flex-basis is set to auto, the browser will use the content to determine size, if flex basis is set to a value, it'll start at that value?
 
-### MDN Docs Flex Demo
+## MDN Docs Flex Demo
 /* One value, width/height: flex-basis */
 flex: 10em; its like font size of the element
 flex: 30%; item will grow 30% in proportion to the container size
@@ -83,7 +83,7 @@ flex: 4px 1 auto;
 all of these first values do the same thing, the flex item will grow four times as much as other flex items
 
 
-### Axes
+## Axes
 flex-grow: 1 would not work the same on flex-direction: column because flex-basis defaults to 0 meaning no height to adjust to because empty divs by default have a height of 0, but flex-grow: 1 or flex 1 1 auto or putting a height on the flex container will fix that. 
 
 When using flex: column, flex-basis: refers to height for obvious reasons
@@ -94,7 +94,7 @@ block-level elements default to the full width of their parent.
 
 __**There are situations where the behavior of flex-direction could change if you are using a language that is written top-to-bottom or right-to-left, but you should save worrying about that until you are ready to start making a website in Arabic or Hebrew.**__
 
-### Alignment
+## Alignment
 you have to remove flex: 1 from the item for these properties to work because that fills up available space
 obviously to align you'd have to apply the alignment to the container
 justify-content: space-between aligns items equally across the main axis
@@ -106,7 +106,7 @@ gap is a new property that works like margin, adds space between items
 example use '''gap: 8px'''
 
 
-### Interactive Guide To Flexbox
+## Interactive Guide To Flexbox
 CSS is comprised of different layout algorithms called layout modes, and each layout mode has its own sub language.
 Default layout mode is flow layout, flexbox is another layout mode
 when display: flex, creates flex formatting context, parent container flex will result in child elements as flex
@@ -196,7 +196,7 @@ Most of the time when we work in two dimensions, we'll want to use CSS Grid, but
 flex-wrap: wrap, we no longer have a single primary axis line that can skewer each item. Effectively, each row acts as its own mini flex container. Instead of 1 big skewer, each row gets its own skewer:
 With flex-wrap: wrap, each item goes from row to stacked like a column when theres no space, it wraps around each other
 
-### [Typical use cases of Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox)
+## [Typical use cases of Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox)
 Navigation:
 [Space distributed outside the items](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout/Typical_Use_Cases_of_Flexbox#space_distributed_outside_the_items)
 ![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/c6a5a841-9b21-45b7-a3a0-0bc6a918d90a)
@@ -227,7 +227,7 @@ Seems like flex 1 will make it block, flex auto will make it grow based on conte
 how he added an extra label
 ![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/c1877dba-0c0f-497c-b016-a9dab27f2ee1)
 
-### A Complete Guide to Flexbox (review)
+## A Complete Guide to Flexbox (review)
 Regular layout:
 block is vertically based
 inline is horizontally based
@@ -276,7 +276,8 @@ _**Note: This property only takes effect on multi-line flexible containers, wher
   column-gap: 20px;
 }`
 
-Items
+### Items
+
 ![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/7ad08b7a-8765-4c59-921c-d49feaed28a6)
 negative numbers are invalid
 
