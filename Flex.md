@@ -259,6 +259,12 @@ There are also two additional keywords you can pair with these values: safe and 
 
 ![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/ed0e633c-4a2c-4de5-8cb0-3c20209a0664)
 
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/b073a693-3614-425a-a319-8f955ad9949f)
+`.container {
+  align-content: flex-start | flex-end | center | space-between | space-around | space-evenly | stretch | start | end | baseline | first baseline | last baseline + ... safe | unsafe;
+}`
+_**Note: This property only takes effect on multi-line flexible containers, where flex-wrap is set to either wrap or wrap-reverse). A single-line flexible container (i.e. where flex-wrap is set to its default value, no-wrap) will not reflect align-content.**_
+
 ![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/4dcab25b-e275-4c2b-b2c1-55432bf9b4b1)
 
 `.container {
