@@ -227,6 +227,66 @@ Seems like flex 1 will make it block, flex auto will make it grow based on conte
 how he added an extra label
 ![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/c1877dba-0c0f-497c-b016-a9dab27f2ee1)
 
+### A Complete Guide to Flexbox (review)
+Regular layout:
+block is vertically based
+inline is horizontally based
+not flexible
+based on block and inline directions
 
+Flexbox layout:
+Flexible, appropriate for components of app
+Based on flex-flow directions
 
+Grid layout:
+Flexible, appropriate for larger scale layouts
 
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/880d9042-0b1e-4152-bc9c-057e9069fa14)
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/821d4afe-5d46-453a-b7bd-31e1dc26c925)
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/231bccfe-881b-4e16-b81c-fc46c2d71f62)
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/aa6294de-c469-4d6b-ae86-95816979f849)
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/88aa8189-a340-45da-805b-8ca8abfed956)
+Note that that browser support for these values is nuanced. For example, space-between never got support from some versions of Edge, and start/end/left/right aren’t in Chrome yet. MDN [has detailed charts](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content). The safest values are flex-start, flex-end, and center.
+`.container {
+  align-items: stretch | flex-start | flex-end | center | baseline | first baseline | last baseline | start | end | self-start | self-end + ... safe | unsafe;
+}`
+
+There are also two additional keywords you can pair with these values: safe and unsafe. Using safe ensures that however you do this type of positioning, you can’t push an element such that it renders off-screen (e.g. off the top) in such a way the content can’t be scrolled too (called “data loss”).
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/ed0e633c-4a2c-4de5-8cb0-3c20209a0664)
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/4dcab25b-e275-4c2b-b2c1-55432bf9b4b1)
+
+`.container {
+  display: flex;
+  ...
+  gap: 10px;
+  gap: 10px 20px; /* row-gap column gap */
+  row-gap: 10px;
+  column-gap: 20px;
+}`
+
+Items
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/7ad08b7a-8765-4c59-921c-d49feaed28a6)
+negative numbers are invalid
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/220d910d-7a58-458c-968b-7c28ab5621a1)
+ It can be a length (e.g. 20%, 5rem, etc.) or a keyword. The auto keyword means “look at my width or height property”
+If set to 0, the extra space around content isn’t factored in. If set to auto, the extra space is distributed based on its flex-grow value.
+
+Flex
+example
+The default is 0 1 auto, but if you set it with a single number value, like flex: 5;, that changes the flex-basis to 0%, so it’s like setting flex-grow: 5; flex-shrink: 1; flex-basis: 0%;.
+`.item {
+  flex: none | [ <'flex-grow'> <'flex-shrink'>? || <'flex-basis'> ]
+}`
+**It is recommended that you use this shorthand property rather than set the individual properties. The shorthand sets the other values intelligently.**
+
+![image](https://github.com/MiiPlusU/css-exercises/assets/77511111/feb48305-56c0-44f8-a5ea-263ba0dd6128)
+`.item {
+  align-self: auto | flex-start | flex-end | center | baseline | stretch;
+}`
